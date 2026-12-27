@@ -1,0 +1,22 @@
+{
+  "name": "planet-world",
+  "private": true,
+  "version": "0.0.0",
+  "description": "星球級 Web 3D 精簡版（Planet World）— 地表漫游、砍樹與地表到太空軌道的無縫縮放",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "lint": "oxlint --deny-warnings",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "oxlint": "^1.99.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.6"
+  }
+}
